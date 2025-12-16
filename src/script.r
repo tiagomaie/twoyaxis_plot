@@ -70,5 +70,5 @@ plt_panel <-
 
 plt_panel
 
-
+ggsave(plot = plt_panel, filename = "example.png", width = 12, height = 6)
 
